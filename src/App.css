@@ -1,0 +1,42 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+}
+
+h2, h3 {
+  color: #333;
+}
+
+div {
+  margin-bottom: 20px;
+}
+
+.tooltip {
+  position: relative;
+  cursor: pointer;
+  margin-left: 6px;
+}
+
+.tooltip-text {
+  visibility: hidden;
+  position: absolute;
+  background: #222;
+  color: #fff;
+  padding: 6px;
+  border-radius: 4px;
+  font-size: 12px;
+  top: 20px;
+  left: 0;
+  width: 220px;
+}
+
+.tooltip:hover .tooltip-text {
+  visibility: visible;
+}
+
+.panel {
+  background: white;
+  padding: 16px;
+  border-radius: 6px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
